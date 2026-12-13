@@ -1,4 +1,5 @@
 backup_dir: ~/repos/jax/dotfiles
+shell: bash
 apps:
   self:
     files_linux: [~/.config/dotbackup/dotbackup.yml]
@@ -74,3 +75,8 @@ apps:
         git config --global core.fsmonitor true
         git config --global core.untrackedCache true
     files: [~/.config/git]
+
+post_backup:
+  - |
+    cd "$BACKUP_DIR"
+    just check
