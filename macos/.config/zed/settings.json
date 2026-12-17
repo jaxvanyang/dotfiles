@@ -53,5 +53,11 @@
 		"cursor_shape": "bar",
 		"blinking": "on",
 	},
+	"experimental": {
+		"permissions": {
+			"management": "ask",
+			"default": "prompt",
+		},
+	},
 }
 // vim: ft=jsonc
